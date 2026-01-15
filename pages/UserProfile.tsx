@@ -170,7 +170,7 @@ const UserProfile: React.FC = () => {
                    className="w-full py-4 text-red-500 font-bold text-sm bg-red-50 rounded-2xl flex items-center justify-center space-x-2 active:scale-95 transition-transform"
                  >
                     <UserMinus size={20} />
-                    <span>Unfriend {user.username}</span>
+                    <span>Unfriend</span>
                  </button>
                  <button 
                    onClick={() => setShowFriendMenu(false)}
@@ -188,9 +188,9 @@ const UserProfile: React.FC = () => {
         <div className="fixed inset-0 z-[70] bg-black/50 backdrop-blur-sm flex items-center justify-center p-6 animate-in fade-in duration-200">
            <div className="bg-white rounded-[32px] p-8 w-full max-w-xs shadow-2xl animate-in zoom-in duration-300">
               <div className="text-center mb-6">
-                 <h3 className="text-xl font-serif font-bold text-slate-900 mb-2">Unfriend {user.username}?</h3>
+                 <h3 className="text-xl font-serif font-bold text-slate-900 mb-2">Unfriend?</h3>
                  <p className="text-sm text-slate-500 leading-relaxed">
-                   Are you sure you want to remove this friend? You won't be able to see their private posts.
+                   Are you sure you want to remove this friend?
                  </p>
               </div>
               <div className="flex space-x-3">
